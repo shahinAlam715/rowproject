@@ -1,0 +1,1171 @@
+/* nav start */
+@media (max-width:767px) {
+
+    .navhed{
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        padding: 20px 20px;
+    }
+
+    .navleft h2{
+        font-size: 36px;
+    }
+
+    .menu-bar{
+    display: block;
+    font-size: 36px;
+    }
+    .menu-cos{
+    display: none;
+    font-size: 36px;
+    }
+
+     .navright ul{
+       position: absolute;
+       top: 85px;
+       left: 50%;
+       transform:translateX(-50%) ;
+       display: none;
+       background-color: yellow;
+       padding: 10px 10px;
+       -webkit-transform:translateX(-50%) ;
+       -moz-transform:translateX(-50%) ;
+       -ms-transform:translateX(-50%) ;
+       -o-transform:translateX(-50%) ;
+}    
+
+.navright ul li{
+    font-size: 30px;
+    margin: 10px 10px;
+}
+
+}
+
+@media (min-width:768px) and (max-width:1023px) {
+
+    .navhed{
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        padding: 20px 20px;
+    }
+
+    .navleft h2{
+        font-size: 46px;
+    }
+
+    .menu-bar{
+    display: block;
+    font-size: 46px;
+    }
+    .menu-cos{
+    display: none;
+    font-size: 46px;
+    }
+
+     .navright ul{
+       position: absolute;
+       top: 95px;
+       left: 50%;
+       transform:translateX(-50%) ;
+       display: none;
+       background-color: yellow;
+       padding: 10px 10px;
+       -webkit-transform:translateX(-50%) ;
+       -moz-transform:translateX(-50%) ;
+       -ms-transform:translateX(-50%) ;
+       -o-transform:translateX(-50%) ;
+}    
+
+.navright ul li{
+    font-size: 40px;
+    margin: 10px 10px;
+}
+
+}
+
+/* nav end */
+
+/* ban start */
+
+@media (max-width:639px) {
+    .banhed{
+    max-width: 1280px;
+    margin: 0 auto;
+    flex-direction: column;
+    text-align: center;
+}
+
+.banleft{
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+    .banleft h5{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.banleft h2{
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.banleft p{
+    padding-right: 0px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+   
+}
+
+.banbuthed{
+   padding: 20px 0;
+   gap: 20px 0;
+    flex-direction: column;
+}
+
+.banrightimg1 img{
+   height: 150px;
+   width: 250px;
+   margin-top: 20px;
+}
+
+.banrightimg2 img{
+    height: 170px;
+    width: 150px;
+}
+
+.banrightimg2{
+    position: absolute;
+    top: 0;
+    right: 20px;
+    content: "";
+}
+
+
+
+}
+
+
+ @media (min-width:640px) and (max-width:767px) {
+
+.banhed{
+    max-width: 1280px;
+    margin: 0 auto;
+    flex-direction: column;
+    text-align: center;
+}
+
+.banleft{
+    margin-top: 50px;
+}
+
+.banleft h5{
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.banleft h2{
+    font-size: 65px;
+    font-weight: 800;
+}
+
+.banleft p{
+    padding-right: 0px;
+    line-height: 30px;
+    font-size: 24px;
+    font-weight: 400;
+    text-align: center;
+   
+}
+
+.banbuthed{
+   padding: 20px 0;
+   gap: 20px 0;
+    flex-direction: column;
+}
+.banbut1 button{
+    width: 220px;
+    height: 60px;
+    font-size: 20px;
+    color: #ffff;
+    border: 2px solid #ffff;
+    background-color: #FD6E0A;
+}
+
+.banbut2 button{
+    width: 220px;
+    height: 60px;
+    font-size: 24px;
+    background-color: #ffff;
+}
+
+.banrightimg1 img{
+   height: 300px;
+   width: 600px;
+   margin-top: 20px;
+}
+
+.banrightimg2 img{
+    height: 320px;
+    width: 370px;
+}
+
+
+} 
+
+
+@media (min-width:768px) and (max-width:1023px) {
+
+.banhed{
+    max-width: 1280px;
+    margin: 0 auto;
+    flex-direction: column;
+    text-align: center;
+}
+
+.banleft{
+    margin-top: 50px;
+}
+
+.banleft h5{
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.banleft h2{
+    font-size: 85px;
+    font-weight: 800;
+}
+
+.banleft p{
+    padding-right: 0px;
+    line-height: 45px;
+    font-size: 35px;
+    font-weight: 400;
+    text-align: center;
+   
+}
+
+.banbuthed{
+   padding: 20px 0;
+   gap: 20px 0;
+    flex-direction: column;
+}
+.banbut1 button{
+    width: 280px;
+    height: 80px;
+    font-size: 28px;
+    color: #ffff;
+    border: 2px solid #ffff;
+    background-color: #FD6E0A;
+}
+
+.banbut2 button{
+    width: 280px;
+    height: 80px;
+    font-size: 28px;
+    background-color: #ffff;
+}
+
+.banrightimg1 img{
+   height: 400px;
+   width: 100%;
+   margin-top: 20px;
+}
+
+.banrightimg2 img{
+    height: 420px;
+    width: 450px;
+}
+
+
+} 
+
+ @media (min-width:1024px) and (max-width:1279px) {
+
+.banhed{
+    max-width: 1280px;
+    margin: 0 auto;
+    flex-direction: column;
+    text-align: center;
+}
+
+.banleft{
+    margin-top: 50px;
+}
+
+.banleft h5{
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.banleft h2{
+    font-size: 85px;
+    font-weight: 800;
+}
+
+.banleft p{
+    padding-right: 0px;
+    line-height: 45px;
+    font-size: 35px;
+    font-weight: 400;
+    text-align: center;
+   
+}
+
+.banbuthed{
+   padding: 20px 0;
+   gap: 20px 0;
+    flex-direction: column;
+}
+.banbut1 button{
+    width: 280px;
+    height: 80px;
+    font-size: 28px;
+    color: #ffff;
+    border: 2px solid #ffff;
+    background-color: #FD6E0A;
+}
+
+.banbut2 button{
+    width: 280px;
+    height: 80px;
+    font-size: 28px;
+    background-color: #ffff;
+}
+
+.banrightimg1 img{
+   height: 400px;
+   width: 100%;
+   margin-top: 20px;
+}
+
+.banrightimg2 img{
+    height: 420px;
+    width: 100%;
+}
+
+
+}
+
+/* Ban End */
+
+
+/* About Start */
+
+@media (max-width: 639px) {
+
+  .abh2p p{
+    padding: 30px 0px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+
+.mydatahed{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 20px;
+    padding-top: 40px;
+}
+
+.mydata1 h5{
+    text-align: center;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.mydata1 h3{
+    text-align: center;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #474747;
+}
+    
+}
+
+@media (min-width:640px) and (max-width:767px) {
+
+    .abh2p p{
+        padding: 30px 20px;
+        text-align: center;
+        line-height: 30px;
+        font-size: 20px;
+        font-weight: 400;
+        font-family: "Open Sans", sans-serif;
+        color: #181818;
+    }
+
+.mydatahed{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 20px;
+    padding-top: 40px;
+}
+
+.mydata1 h5{
+    text-align: center;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.mydata1 h3{
+    text-align: center;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #474747;
+}
+    
+}
+
+@media (min-width:768px) and (max-width:1023px) {
+
+    .abh2p p{
+        padding: 30px 20px;
+        text-align: center;
+        line-height: 30px;
+        font-size: 20px;
+        font-weight: 400;
+        font-family: "Open Sans", sans-serif;
+        color: #181818;
+    }
+
+.mydatahed{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 20px;
+    padding-top: 40px;
+}
+
+.mydata1 h5{
+    text-align: center;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.mydata1 h3{
+    text-align: center;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #474747;
+}
+    
+}
+
+@media (min-width:1024px) and (max-width:1279px) {
+
+.abh2p h2{
+    padding-top: 50px;
+    text-align: center;
+    font-size: 45px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+    .abh2p p{
+        padding: 30px 20px;
+        text-align: center;
+        line-height: 40px;
+        font-size: 36px;
+        font-weight: 400;
+        font-family: "Open Sans", sans-serif;
+        color: #181818;
+    }
+
+.mydatahed{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 20px;
+    padding-top: 40px;
+}
+
+.mydata1 h5{
+    text-align: center;
+    line-height: 30px;
+    font-size: 30px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.mydata1 h3{
+    text-align: center;
+    line-height: 30px;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 20px 0;
+    font-family: "Open Sans", sans-serif;
+    color: #474747;
+}
+    
+}
+
+/* About End */
+
+
+/* Skill Start */
+
+@media (max-width:639px) {
+    
+   .skillh2p p{
+    padding: 30px 0px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+.card{
+    margin-top: 30px;
+    display: block;
+    justify-content: center;
+}
+
+.skill1{
+    height: 377px;
+    width: 275px;
+    margin: 20px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    padding: 20px 10px;
+    border-radius: 10px;
+    background-color: #ffff;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+
+}
+
+@media (min-width:640px) and (max-width:767px) {
+    
+   .skillh2p p{
+    padding: 30px 0px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+.card{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill1{
+    height: 377px;
+    width: 275px;
+    margin: 20px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    padding: 20px 10px;
+    border-radius: 10px;
+    background-color: #ffff;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+
+}
+
+
+@media (min-width:768px) and (max-width:1023px) {
+    
+   .skillh2p p{
+    padding: 30px 0px;
+    text-align: center;
+    line-height: 40px;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+.card{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill1{
+    height: 417px;
+    width: 275px;
+    padding: 10px 10px;
+    margin: 20px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    background-color: #ffff;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.skill1 img{
+    margin: 20px 0;
+    height: 54px;
+    width: 54px;
+}
+
+.skill1 h3{
+    font-size: 26px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+.skill1 p{
+    margin-top: 20px;
+    margin-right: 40px;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+
+}
+
+@media (min-width:1024px) and (max-width:1279px) {
+    
+   .skillh2p p{
+    padding: 30px 0px;
+    text-align: center;
+    line-height: 40px;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+.card{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill1{
+    height: 417px;
+    width: 275px;
+    padding: 10px 10px;
+    margin: 20px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    background-color: #ffff;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.skill1 img{
+    margin: 20px 0;
+    height: 54px;
+    width: 54px;
+}
+
+.skill1 h3{
+    font-size: 26px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+.skill1 p{
+    margin-top: 20px;
+    margin-right: 40px;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+
+}
+
+/* Skill End */
+
+
+/* EduExp Start */
+
+@media (max-width: 639px) {
+    
+.eduexp{
+    display: block;
+    justify-content: center;
+    padding: 10px 20px;
+}
+
+.edu p{
+    padding-top: 20px;
+    padding-right: 0px;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.exp p{
+    padding-top: 20px;
+    padding-right: 0px;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+
+.eduexpbut button{
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+    color: #ffff;
+    border: 2px solid #ffff;
+    background-color: #FD6E0A;
+}
+
+.horizon{
+    margin-top: 20px;
+    width: 100%;
+}
+
+}
+
+@media (min-width:640px) and (max-width:767px) {
+    
+.eduexp{
+    display: block;
+    justify-content: center;
+    padding: 10px 20px;
+}
+
+.edu p{
+    padding-top: 20px;
+    padding-right: 0px;
+    line-height: 30px;
+    font-size: 30px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.exp p{
+    padding-top: 20px;
+    padding-right: 0px;
+    line-height: 30px;
+    font-size: 30px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+
+.eduexpbut button{
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+    color: #ffff;
+    border: 2px solid #ffff;
+    background-color: #FD6E0A;
+}
+
+.horizon{
+    margin-top: 20px;
+    width: 100%;
+}
+
+}
+
+@media (min-width:768px) and (max-width:1023px) {
+    
+.eduexp{
+    display: block;
+    justify-content: center;
+    padding: 10px 20px;
+}
+
+.edu p{
+    padding-top: 20px;
+    padding-right: 0px;
+    line-height: 30px;
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.exp p{
+    padding-top: 20px;
+    padding-right: 0px;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+
+.eduexpbut button{
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+    color: #ffff;
+    border: 2px solid #ffff;
+    background-color: #FD6E0A;
+}
+
+.horizon{
+    margin-top: 20px;
+    width: 100%;
+}
+
+}
+
+@media(min-width:1024px) and (max-width:1279px) {
+
+.exhedh2 h2{
+    padding-top: 50px;
+    text-align: center;
+    font-size: 55px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+    
+.eduexp{
+    display: block;
+    justify-content: center;
+    padding: 10px 20px;
+}
+
+.edu h2{
+    padding-top: 50px;
+    font-size: 48px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #474747;
+}
+
+.edu h3{
+    padding-top: 30px;
+    font-size: 42px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #474747;
+}
+
+.edu h5{
+    padding: 10px 0;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.edu p{
+    padding-top: 20px;
+    padding-right: 0px;
+    line-height: 50px;
+    font-size: 34px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.exp h2{
+    padding-top: 50px;
+    font-size: 48px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #474747;
+}
+
+.exp h3{
+    padding-top: 30px;
+    font-size: 42px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #474747;
+}
+
+.exp h5{
+    padding: 10px 0;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+.exp p{
+    padding-top: 20px;
+    padding-right: 0px;
+    line-height: 50px;
+    font-size: 34px;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    color: #757575;
+}
+
+
+.eduexpbut button{
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+    color: #ffff;
+    border: 2px solid #ffff;
+    background-color: #FD6E0A;
+}
+
+.horizon{
+    margin-top: 20px;
+    width: 100%;
+}
+
+
+
+}
+
+/* EduExp End */
+
+
+/* Contact Start */
+
+@media (max-width:639px) {
+    
+    .lefrighed {
+        display: block;
+        justify-content: center;
+        padding: 0 20px;
+    }
+    
+    .righthed h2{
+        margin: 20px 0;
+        font-size: 35px;
+        font-weight: 700;
+        font-family: "Open Sans", sans-serif;
+        color: #181818;
+    }
+    
+    .inp1 input{
+        height: 64px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 16px;
+        padding-left: 20px;
+        outline: none;
+    }
+    
+    .inp2 input{
+        height: 64px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 16px;
+        padding-left: 20px;
+        outline: none;
+    }
+    
+    .inp3 textarea{
+        height: 200px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 16px;
+        padding-top: 10px;
+        padding-left: 20px;
+        outline: none;
+    }
+}
+
+
+@media (min-width:640px) and (max-width:767px) {
+    
+    .lefrighed {
+        display: block;
+        justify-content: center;
+        padding: 0 20px;
+    }
+    
+    .righthed h2{
+        margin: 20px 0;
+        font-size: 35px;
+        font-weight: 700;
+        font-family: "Open Sans", sans-serif;
+        color: #181818;
+    }
+    
+    .inp1 input{
+        height: 64px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 16px;
+        padding-left: 20px;
+        outline: none;
+    }
+    
+    .inp2 input{
+        height: 64px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 16px;
+        padding-left: 20px;
+        outline: none;
+    }
+    
+    .inp3 textarea{
+        height: 200px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 16px;
+        padding-top: 10px;
+        padding-left: 20px;
+        outline: none;
+    }
+}
+
+
+@media (min-width:768px) and (max-width:1023px) {
+    
+.lefrighed {
+        display: block;
+        justify-content: center;
+        padding: 0 20px;
+    }
+
+.lefthed h2{
+    font-size: 45px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+.lefthed p {
+    padding-top: 20px;
+    font-size: 30px;
+    font-weight: 400;
+    padding-right: 100px;
+    line-height: 30px;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+    
+    .righthed h2{
+        margin: 20px 0;
+        font-size: 45px;
+        font-weight: 700;
+        font-family: "Open Sans", sans-serif;
+        color: #181818;
+    }
+    
+    .inp1 input{
+        height: 64px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 20px;
+        padding-left: 20px;
+        outline: none;
+    }
+    
+    .inp2 input{
+        height: 64px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 20px;
+        padding-left: 20px;
+        outline: none;
+    }
+    
+    .inp3 textarea{
+        height: 200px;
+        width: 100%;
+        margin: 20px 0;
+        background-color: #ffff;
+        font-size: 20px;
+        padding-top: 10px;
+        padding-left: 20px;
+        outline: none;
+    }
+}
+
+
+@media (min-width:1024px) and (max-width:1279px) {
+    
+.lefthed h2{
+    font-size: 50px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+
+.lefthed p {
+    padding-top: 20px;
+    font-size: 36px;
+    font-weight: 400;
+    padding-right: 100px;
+    line-height: 40px;
+    font-family: "Open Sans", sans-serif;
+    color: #181818;
+}
+    
+    .righthed h2{
+        margin: 20px 0;
+        font-size: 45px;
+        font-weight: 700;
+        font-family: "Open Sans", sans-serif;
+        color: #181818;
+    }
+    
+}
+
+
+/* Contact End */
+
+
